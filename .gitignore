@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Model files
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.safetensors
+
+# Datasets
+data/
+datasets/
+
+# OS files
+.DS_Store
+Thumbs.db
